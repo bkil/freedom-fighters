@@ -7,3 +7,5 @@
 * https://iradesign.io/
 * https://openclipart.org/
 * https://undraw.co/
+* https://gifcities.neocities.org/
+* https://www.pexels.com/
