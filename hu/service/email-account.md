@@ -261,6 +261,7 @@ XMPP:
 ### tvn.hu
 
 * https://www.tvn.hu/reg/reg2.tvn (TVN.hu Kft.)
+* https://tvn.hu/reg/reg3.tvn
 * xfree.hu
 * blog.xfree.hu
 
