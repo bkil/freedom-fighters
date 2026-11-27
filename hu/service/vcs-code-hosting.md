@@ -90,6 +90,11 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
 * https://about.0xacab.org/
 * GitLab
 
+### bolha.dev
+
+* https://bolha.dev/
+* Forgejo
+
 ### ChiselApp.com
 
 * https://chiselapp.com/
@@ -139,6 +144,11 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
 * cenzúrázatlan: Kuba
 * van API CORS
 
+### git.gay
+
+* https://git.gay/
+* Forgejo
+
 ### GitNet.fr
 
 * https://gitnet.fr/
@@ -146,6 +156,11 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
   * nincs API CORS
 * van statikus HTML pages: https://gitnet.page/
   * nincs pages CORS
+
+### kaki87.net
+
+* https://git.kaki87.net/
+* Forgejo
 
 ### NotABug.org
 
@@ -200,6 +215,11 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
 * https://osdn.net/
 * Git, Subversion, Mercurial
 
+### opencommit.eu
+
+* https://opencommit.eu/
+* Forgejo
+
 ### perforce
 
 * https://www.perforce.com/products/helix-teamhub/pricing
@@ -210,6 +230,11 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
 
 * https://www.plasticscm.com/pricing
 * 5GB tárhely
+
+### pub.solar
+
+* https://git.pub.solar/
+* Forgejo
 
 ### RocketGit
 
@@ -224,6 +249,11 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
 * http://shithub.us/
 
 > It is running on git9, hosted on 9front and uses dp9ik authentication for pushing code
+
+### sij.ai
+
+* https://sij.ai/
+* Forgejo
 
 ### vibeberg.org
 
@@ -324,3 +354,4 @@ A regisztrációkat tipikusan egyenként hagyják jóvá az üzemeltetők.
 * https://www.gnu.org/software/repo-criteria-evaluation.html
 * https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities
 * https://wiki.p2pfoundation.net/List_of_Community-Hosted_GitLab_Instances
+* https://codeberg.org/forgejo-contrib/delightful-forgejo#user-content-public-instances
