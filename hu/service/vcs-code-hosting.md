@@ -140,7 +140,7 @@ Azon szolgáltatóknál ahol nincs CI/CD vagy statikus webkiszolgálás, sokszor
 * helyszín: Kína
 * wiki
 * gazdag REST API funkciók: projekt menedzsment, hibajegyek, változáscsomagok, fájlok létrehozása
-  * https://docs.gitea.io/en-us/api-usage/
+  * https://docs.gitea.com/development/api-usage
 * cenzúrázatlan: Kuba
 * van API CORS
 
